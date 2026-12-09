@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dmytro's 3D asset portfolio. Explore Summer Oak Tree for Unity URP, with photographic materials, foliage wind, mesh LODs and a distant impostor. Contact Dmytro for asset support and enquiries.">
+  <meta name="theme-color" content="#15231c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dmytro - 3D assets for real-time worlds">
+  <meta property="og:description" content="Independent 3D creator. Explore the Summer Oak Tree project and get in touch.">
+  <meta property="og:image" content="assets/images/oak-cover.webp">
+  <title>Dmytro - 3D Assets &amp; Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Dmytro home"><span class="brand-mark" aria-hidden="true">D.</span><span>Dmytro<span class="brand-sub">3D asset creator</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span>Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="#work">Selected work</a><a href="#about">About</a><a href="#contact" class="nav-contact">Get in touch</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="home" class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="short-rule" aria-hidden="true"></span>Independent 3D creator</p>
+        <h1 id="hero-title">Assets for<br>your next<br><em>world.</em></h1>
+        <p class="hero-intro">I'm Dmytro. I create 3D assets for real-time environments, with a focus on useful details and clear setup.</p>
+        <div class="hero-actions"><a class="button button-lime" href="#work">Explore my work</a><a class="text-link" href="#contact">Contact me</a></div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><p>From photographic materials<br>to ready-to-place Unity prefabs.</p></div>
+      </div>
+      <figure class="hero-visual">
+        <div class="image-label"><span>Featured project</span><span class="tiny-line" aria-hidden="true"></span><span>Unity URP</span></div>
+        <img src="assets/images/oak-cover.webp" alt="Summer oak tree rendered in Unity URP, showing its complete canopy, textured trunk and ground shadow" width="1560" height="1040" fetchpriority="high">
+        <figcaption><span>Summer Oak Tree</span><span class="image-caption-detail">Actual Unity render</span></figcaption>
+      </figure>
+    </section>
+    <div class="project-strip" aria-label="Featured project highlights"><span>Summer Oak Tree</span><span>Photographic PBR</span><span>Foliage wind</span><span>4 mesh LODs + impostor</span></div>
+
+    <section id="work" class="work-section light-section" aria-labelledby="work-title">
+      <div class="section-shell">
+        <div class="section-topline"><p class="eyebrow dark-eyebrow">Selected work</p><span class="section-aside">Environment assets / Vegetation</span></div>
+        <div class="project-heading"><div><h2 id="work-title">Summer<br>Oak Tree<span class="title-dot">.</span></h2></div><div class="project-intro"><span class="tag">Unity URP</span><p>A summer oak for woodland, countryside and outdoor scenes. Photographic bark and foliage materials bring the surface detail; geometric LODs and a captured impostor handle different viewing distances.</p><a href="assets/documents/Summer_Oak_User_Guide.pdf" class="download-link" target="_blank" rel="noopener">Read the user guide <span>PDF</span></a></div></div>
+
+        <div class="gallery" aria-label="Summer Oak project gallery">
+          <figure class="gallery-stage">
+            <a id="gallery-open" href="assets/images/oak-full.webp" aria-label="Enlarge the full tree render">
+              <img id="gallery-image" src="assets/images/oak-full.webp" alt="Full Summer Oak Tree in neutral presentation lighting in Unity URP" width="1600" height="900" loading="lazy">
+              <span class="zoom-hint">View image <span aria-hidden="true">+</span></span>
+            </a>
+            <figcaption><span id="gallery-title">The complete tree</span><span id="gallery-caption">LOD0 · rendered in Unity URP</span></figcaption>
+          </figure>
+          <div class="gallery-thumbnails" role="group" aria-label="Choose a project image">
+            <button type="button" class="gallery-thumb is-selected" data-shot="0" aria-pressed="true"><img src="assets/images/thumb-tree.webp" alt="" width="320" height="180" loading="lazy"><span>Full tree</span></button>
+            <button type="button" class="gallery-thumb" data-shot="1" aria-pressed="false"><img src="assets/images/thumb-bark.webp" alt="" width="320" height="180" loading="lazy"><span>Bark detail</span></button>
+            <button type="button" class="gallery-thumb" data-shot="2" aria-pressed="false"><img src="assets/images/thumb-foliage.webp" alt="" width="320" height="180" loading="lazy"><span>Foliage detail</span></button>
+            <button type="button" class="gallery-thumb" data-shot="3" aria-pressed="false"><img src="assets/images/thumb-lods.webp" alt="" width="320" height="180" loading="lazy"><span>LOD comparison</span></button>
+          </div>
+        </div>
+
+        <div class="project-stats"><div><strong>18,080</strong><span>triangles at LOD0</span></div><div><strong>5</strong><span>total detail levels</span></div><div><strong>128</strong><span>captured impostor views</span></div><div><strong>2</strong><span>ready-to-place prefabs</span></div></div>
+        <div class="project-details"><div><h3>Made to work<br>in a scene.</h3><p>Adjust the foliage wind, place a complete tree or use the standalone distant impostor. The package includes an automatic LODGroup, a trunk collider, demo scenes and an English setup guide.</p><a class="button button-dark" href="mailto:dmutidze1@gmail.com?subject=Summer%20Oak%20Tree%20enquiry">Ask about this asset</a></div><div class="detail-list"><div><span>Materials</span><p>Photographic bark and foliage, cutout leaves and packed PBR maps.</p></div><div><span>Wind</span><p>Shader-driven terminal foliage movement with adjustable strength and speed.</p></div><div><span>Distance</span><p>Four geometric LODs and a two-triangle camera-facing impostor.</p></div><div><span>Setup</span><p>Two prefabs, two demo scenes and configured Unity materials.</p></div></div></div>
+
+        <details class="specification-panel"><summary>Technical specifications <span aria-hidden="true">+</span></summary><div class="specification-content"><div class="table-scroll"><table><caption>Triangle count per detail level</caption><thead><tr><th scope="col">Detail level</th><th scope="col">Triangles</th><th scope="col">Representation</th></tr></thead><tbody><tr><th scope="row">LOD0</th><td>18,080</td><td>Geometry</td></tr><tr><th scope="row">LOD1</th><td>9,140</td><td>Geometry</td></tr><tr><th scope="row">LOD2</th><td>4,120</td><td>Geometry</td></tr><tr><th scope="row">LOD3</th><td>2,470</td><td>Geometry</td></tr><tr><th scope="row">LOD4</th><td>2</td><td>128-view impostor</td></tr></tbody></table></div><div class="specification-notes"><p><strong>Textures:</strong> nine PNG maps. Bark source maps are 4096 × 8192, imported at 2048 × 4096. Foliage is 4096 × 4096; the impostor atlas is 4096 × 2048.</p><p><strong>Verified setup:</strong> Unity 6000.5.5f1, URP 17.6 and Windows desktop. Other render pipelines, versions and platforms have not been validated.</p><p><strong>Wind and lighting:</strong> the trunk and structural branches remain static. The distant impostor has no wind animation or shadow casting. Use real-time lighting and probes; no unique foliage lightmap UVs are supplied.</p></div></div></details>
+        <details class="specification-panel credits-panel"><summary>Process &amp; texture credits <span aria-hidden="true">+</span></summary><div class="credits-content"><p>The tree was developed with an AI-assisted Blender/Python workflow, followed by foliage placement revisions, mesh cleanup, LOD construction, texture packing, impostor capture and Unity validation. Unity scripts and shaders were also developed with AI assistance.</p><p>Bark photographs: <a href="https://polyhaven.com/a/jolcham_oak_bark_01" target="_blank" rel="noopener noreferrer">Jolcham Oak Bark 01</a> by Charlotte Baglioni, Poly Haven. Leaf photographs: Oak Leaf 01-04 by Dorian Zgraggen, <a href="https://www.cgbookcase.com/textures" target="_blank" rel="noopener noreferrer">CGBookcase</a>. The source photographs are CC0. No AI-generated raster textures are used.</p></div></details>
+      </div>
+    </section>
+
+    <section id="about" class="about-section section-shell" aria-labelledby="about-title"><div><p class="eyebrow">Behind the assets</p><h2 id="about-title">Hi, I'm<br><em>Dmytro.</em></h2></div><div class="about-copy"><p class="about-lead">I care about what happens after a model goes into a game scene.</p><p>My work brings together 3D geometry, photographic materials and the practical setup around an asset: detail levels, materials, prefabs and documentation.</p><p>Summer Oak Tree is an example of that process, from shaping the model and placing foliage to setting up its wind and distant representation in Unity.</p><div class="tool-tags" aria-label="Workflow tools"><span>Blender</span><span>Unity URP</span><span>PBR materials</span><span>Asset setup</span></div></div></section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-title"><div class="section-shell"><p class="eyebrow dark-eyebrow">Contact &amp; asset support</p><div class="contact-grid"><div><h2 id="contact-title">Let's talk<br>about your<br><em>next scene.</em></h2></div><div class="contact-card"><span class="contact-label">Email Dmytro</span><a class="email-link" id="contact-email" href="mailto:dmutidze1@gmail.com?subject=3D%20asset%20enquiry">dmutidze1@gmail.com</a><div class="contact-actions"><a class="button button-dark" href="mailto:dmutidze1@gmail.com?subject=3D%20asset%20enquiry">Write an email</a><button id="copy-email" class="copy-button" type="button">Copy email</button></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p><p class="support-note">For asset support, include the asset name, your Unity version and render pipeline, plus a short description of the issue.</p><a class="support-guide" href="assets/documents/Summer_Oak_User_Guide.pdf" target="_blank" rel="noopener">Summer Oak setup guide <span>PDF</span></a></div></div></div></section>
+  </main>
+  <footer class="site-footer section-shell"><a class="footer-name" href="#home">Dmytro<span>3D asset creator</span></a><p>© <span id="year">2026</span> Dmytro. All rights reserved.</p><a href="#contact">Contact &amp; support</a></footer>
+  <dialog id="image-dialog" class="image-dialog" aria-labelledby="dialog-title"><div class="dialog-bar"><h2 id="dialog-title">The complete tree</h2><button type="button" id="close-dialog" aria-label="Close image">Close <span aria-hidden="true">×</span></button></div><img id="dialog-image" src="assets/images/oak-full.webp" alt="Full Summer Oak Tree in Unity URP" width="1600" height="900"><div class="dialog-bottom"><button type="button" id="previous-image">Previous</button><p id="dialog-counter" aria-live="polite">1 / 4</p><button type="button" id="next-image">Next</button></div></dialog>
+</body>
+</html>
